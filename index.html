@@ -1,0 +1,147 @@
+<html lang="az"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>eMoyka</title>
+  <meta name="description" content="eMoyka — найдите ближайшую автомойку, выберите время и приезжайте без очередей. Доступно в Баку. RU/AZ/EN.">
+  <link rel="icon" type="image/webp" href="https://firebasestorage.googleapis.com/v0/b/emoyka-d56cd.firebasestorage.app/o/assets%2Flogo.webp?alt=media&amp;token=41a25af3-d494-42a9-a37c-7e2cfe52fa1a">
+  <link rel="stylesheet" href="home.css">
+</head>
+<body>
+  <header>
+    <div class="container h-inner">
+      <div class="brand">
+        <img src="https://firebasestorage.googleapis.com/v0/b/emoyka-d56cd.firebasestorage.app/o/assets%2Flogo.webp?alt=media&amp;token=41a25af3-d494-42a9-a37c-7e2cfe52fa1a" alt="eMoyka" loading="eager" onerror="this.style.border='2px solid red';console.error('Logo failed to load:', this.src)" onload="this.classList.add('loaded')" class="loaded">
+        <strong style="font-size:1.25rem; color:var(--slate-900);">eMoyka</strong>
+      </div>
+      <!-- Only language in the top right -->
+      <div class="top-actions">
+        <div class="lang-dropdown" id="lang-dropdown">
+          <button class="lang-dropdown-btn" id="lang-dropdown-btn" aria-expanded="false" aria-haspopup="true">
+            <span id="lang-current">AZ</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="lang-dropdown-menu" id="lang-dropdown-menu" role="menu">
+            <button class="lang-dropdown-item" data-lang="en" role="menuitem"><span style="margin-right:0.5rem">🇬🇧</span> English</button>
+            <button class="lang-dropdown-item" data-lang="ru" role="menuitem"><span style="margin-right:0.5rem">🇷🇺</span> Русский</button>
+            <button class="lang-dropdown-item active" data-lang="az" role="menuitem"><span style="margin-right:0.5rem">🇦🇿</span> Azərbaycanca</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO: slogan + store buttons -->
+  <section id="home" class="section" style="position:relative;overflow:hidden">
+    <div class="bubbles" aria-hidden="true" id="bubbles"><span class="bubble" style="left: 0%; animation-delay: 0s; animation-duration: 7s;"></span><span class="bubble" style="left: 11%; animation-delay: 0.7s; animation-duration: 8s;"></span><span class="bubble" style="left: 22%; animation-delay: 1.4s; animation-duration: 9s;"></span><span class="bubble" style="left: 33%; animation-delay: 2.1s; animation-duration: 10s;"></span><span class="bubble" style="left: 44%; animation-delay: 2.8s; animation-duration: 11s;"></span><span class="bubble" style="left: 55%; animation-delay: 3.5s; animation-duration: 7s;"></span><span class="bubble" style="left: 66%; animation-delay: 0s; animation-duration: 8s;"></span><span class="bubble" style="left: 77%; animation-delay: 0.7s; animation-duration: 9s;"></span><span class="bubble" style="left: 88%; animation-delay: 1.4s; animation-duration: 10s;"></span><span class="bubble" style="left: 99%; animation-delay: 2.1s; animation-duration: 11s;"></span><span class="bubble" style="left: 10%; animation-delay: 2.8s; animation-duration: 7s;"></span><span class="bubble" style="left: 21%; animation-delay: 3.5s; animation-duration: 8s;"></span><span class="bubble" style="left: 32%; animation-delay: 0s; animation-duration: 9s;"></span><span class="bubble" style="left: 43%; animation-delay: 0.7s; animation-duration: 10s;"></span><span class="bubble" style="left: 54%; animation-delay: 1.4s; animation-duration: 11s;"></span><span class="bubble" style="left: 65%; animation-delay: 2.1s; animation-duration: 7s;"></span><span class="bubble" style="left: 76%; animation-delay: 2.8s; animation-duration: 8s;"></span><span class="bubble" style="left: 87%; animation-delay: 3.5s; animation-duration: 9s;"></span></div>
+    <div class="container grid grid-2">
+      <div>
+        <h1 data-i18n="slogan" class="">Avtoyumanı bir neçə toxunuşla sifariş edin</h1>
+        <p class="lead" data-i18n="heroLead">Yaxın avtoyumanı tap, vaxt seç və növbəsiz gəl.</p>
+
+        <!-- App Store Links -->
+        <div class="app-stores">
+          <a href="https://apps.apple.com/app/emoyka/id6753261069" target="_blank" rel="noopener noreferrer" class="app-store-btn apple" aria-label="Download on App Store">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M17.05 20.28c-.98.95-2.05.88-3.08.4-1.09-.5-2.08-.48-3.24 0-1.44.62-2.2.44-3.06-.4C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.54 4.09l.01-.01zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"></path>
+            </svg>
+            <span>App Store</span>
+          </a>
+          <a href="https://play.google.com/store/apps/details?id=com.emoyka.customer" target="_blank" rel="noopener noreferrer" class="app-store-btn google" aria-label="Get it on Google Play">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M3,20.5V3.5C3,2.91 3.34,2.39 3.84,2.15L13.69,12L3.84,21.85C3.34,21.6 3,21.09 3,20.5M16.81,15.12L6.05,21.34L14.54,12.85L16.81,15.12M20.16,10.81C20.5,11.08 20.75,11.5 20.75,12C20.75,12.5 20.53,12.9 20.18,13.18L17.89,14.5L15.39,12L17.89,9.5L20.16,10.81M6.05,2.66L16.81,8.88L14.54,11.15L6.05,2.66Z"></path>
+            </svg>
+            <span>Google Play</span>
+          </a>
+        </div>
+
+        <div style="margin-top:2rem" class="muted">
+          <div style="display:flex;gap:.75rem;align-items:center;font-weight:500">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="" style="color:var(--sky-600)">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            <span data-i18n="cityOnly" class="">Xidmət yalnız Bakı şəhərindədir</span>
+          </div>
+        </div>
+      </div>
+      <div style="display:flex;align-items:center;justify-content:center;">
+        <div class="qr-code" id="qr-container">
+          <img src="https://firebasestorage.googleapis.com/v0/b/emoyka-d56cd.firebasestorage.app/o/QR%20codes%2Fcustomer.webp?alt=media&amp;token=8baf13c0-31b7-4554-99a7-2f971b3d80e7" alt="QR Code" loading="eager" onload="this.classList.add('loaded');this.closest('.qr-code')?.classList.remove('loading')" onerror="this.closest('.qr-code')?.classList.remove('loading')" class="loaded">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="how" class="section" style="background:#fff">
+    <div class="container">
+      <h2 data-i18n="howTitle" style="text-align:center; margin-bottom:3rem;" class="">Rezervasiya prosesi</h2>
+      <div class="steps">
+        <div class="card">
+          <div class="card-h"><span class="step-num">1</span><strong data-i18n="s1" class="">Avtoyuma seç</strong></div>
+          <div class="card-c muted" data-i18n="s1d">Xəritədə qiymət və reytinqlərə bax, lökasiya seç.</div>
+        </div>
+        <div class="card">
+          <div class="card-h"><span class="step-num">2</span><strong data-i18n="s2" class="">Vaxt təyin et</strong></div>
+          <div class="card-c muted" data-i18n="s2d">Boş slotlar dərhal görünür. Tarix və xidməti təsdiqlə.</div>
+        </div>
+        <div class="card">
+          <div class="card-h"><span class="step-num">3</span><strong data-i18n="s3" class="">1 kliklə təsdiq et</strong></div>
+          <div class="card-c muted" data-i18n="s3d">Bütün detallarla электрон talon al.</div>
+        </div>
+        <div class="card">
+          <div class="card-h"><span class="step-num">4</span><strong data-i18n="s4" class="">Gəl və ödə</strong></div>
+          <div class="card-c muted" data-i18n="s4d">Talonunu göstər və yerində ödə.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <!-- Links: Menu -->
+        <div class="footer-col">
+          <h4 data-i18n="menu" class="">Menyu</h4>
+          <ul class="footer-links-list">
+            <li><a href="#home" data-i18n="home" class="">Əsas</a></li>
+            <li><a href="#how" data-i18n="howItWorks" class="">Necə işləyir</a></li>
+          </ul>
+        </div>
+
+        <!-- Links: Resources -->
+        <div class="footer-col">
+          <h4 data-i18n="resources" class="">Resurslar</h4>
+          <ul class="footer-links-list">
+             <li><a href="mailto:info@emoyka.com" data-i18n="supportTitle" class="">Dəstək</a></li>
+             <li><a href="/static/privacy-policy.html" target="_blank" data-i18n="privacy" class="">Məxfilik siyasəti</a></li>
+          </ul>
+        </div>
+
+        <!-- Brand Column -->
+        <div class="footer-col">
+          <h4 data-i18n="followUs" class="">Bizi izləyin</h4>
+          <ul class="footer-links-list">
+             <li><a href="https://www.facebook.com/people/EMoyka/61580871996771" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+             <li><a href="https://www.instagram.com/emoyka.az" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+             <li><a href="https://www.tiktok.com/@emoyka.az/" target="_blank" rel="noopener noreferrer">TikTok</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          © <span id="year">2026</span> eMoyka. <span data-i18n="rights" class="">Bütün hüquqlar qorunur.</span><br>
+          <span style="opacity:0.8">A property of MIKS Technologies MMC.</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="constants.js"></script>
+  <script src="home.js" defer=""></script>
+
+
+</body></html>
